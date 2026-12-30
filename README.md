@@ -1,114 +1,31 @@
-# Hi, I'm Praise Folorunso 👋
+# Praise Oluwapelumi Folorunso
 
-### Software Engineer · Product Builder · Web3 Enthusiast
+Full-stack developer based in Ibadan, Nigeria. I build web and mobile products with TypeScript, React, React Native (Expo), Next.js, Vite, Node.js and NestJS.
 
-I build software, explore emerging technologies, and enjoy turning complex ideas into practical products.
+Portfolio: https://devapus.vercel.app · LinkedIn: https://www.linkedin.com/in/devapus · Email: folorunsopraise580@gmail.com
 
-My interests span full-stack engineering, distributed systems, blockchain infrastructure, developer tooling, and product architecture. I enjoy working across the stack, understanding how systems fit together, and building solutions that are useful beyond the code itself.
+## A note on this GitHub account
 
-I believe good engineering is not just about making things work. It's about making them reliable, maintainable, scalable, and meaningful.
+My previous GitHub account was hacked and deleted, including Expo apps I had worked on. This account is the rebuilt one, so its public history is shorter than my actual experience. Most of my production work is in private client repositories and cannot be published. The public demo repositories pinned here are clean, newly written showcase code — not client code, and not backdated.
 
----
+## Experience highlights
 
-### A little about me
+- **Pepsa** — Full-stack development for a logistics platform (vendor, admin and rider surfaces).
+- **MySounds** — Full-stack and mobile development, including React Native work.
+- **Rick Development** — Full Stack Engineer: Next.js, NestJS, React and Vite.
+- **NUPRC** — Part of the team that worked on NUPRC web work (team member, not sole builder).
+- **Apus Industries** — Founder / Lead Full Stack Developer. Built FieldOps (React, Vite, TypeScript, NestJS, PostgreSQL, Prisma); it has no customers yet.
+- **SupaDEX** — Solidity exchange work, testnet only and not audited.
 
-- Software engineer with a focus on full-stack development and modern application architecture.
-- Interested in building scalable systems and solving real-world technical problems.
-- Exploring the intersection of traditional software engineering and decentralized technologies.
-- Building and experimenting with independent products and developer-focused technologies.
-- Interested in system design, engineering efficiency, product strategy, and continuous learning.
-- Always curious about how things work beneath the abstraction.
+## Stack
 
-**Current philosophy:** Build thoughtfully. Understand deeply. Improve continuously.
+TypeScript · JavaScript · React · React Native / Expo · Next.js · Vite · Tailwind CSS · Node.js · NestJS · Express · PostgreSQL · MongoDB · Prisma · REST APIs · Solidity · Go
 
----
+## Showcase repositories
 
-### What I'm working with
+- [nest-tasks-api](https://github.com/devapus/nest-tasks-api) — NestJS REST API with login and per-user tasks.
+- [react-vite-admin-dashboard](https://github.com/devapus/react-vite-admin-dashboard) — React + Vite + TypeScript admin dashboard.
+- [next-listing-search](https://github.com/devapus/next-listing-search) — Next.js listing search app.
+- [expo-task-app](https://github.com/devapus/expo-task-app) — Expo React Native task app demo.
 
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![GoLang](https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=for-the-badge)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Infrastructure**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Web3 & Blockchain**
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Foundry](https://img.shields.io/badge/Foundry-1C1C1C?style=flat-square&logo=ethereum&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Viem](https://img.shields.io/badge/Viem-000000?style=flat-square)
-![Wagmi](https://img.shields.io/badge/Wagmi-000000?style=flat-square)
-
-**Tools & Workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
----
-
-### Things I'm building and exploring
-
-I enjoy working on projects that challenge conventional approaches to software and technology.
-
-- **KYRO** — Exploring a new approach to social interaction, participation, and digital communities.
-- **SupaCore** — Building institutional-grade settlement and financial interoperability infrastructure.
-- **SupaDAO / SupaDEX** — Exploring advanced decentralized exchange architecture, liquidity mechanisms, and on-chain financial systems.
-- **VYRA** — Exploring a cross-platform development framework with a focus on performance, developer experience, and native execution.
-
-These projects reflect my interest in building technology that solves problems at different levels of the stack.
-
----
-
-### Beyond writing code
-
-I'm particularly interested in:
-
-- Distributed systems and system design.
-- Software architecture and engineering best practices.
-- Blockchain infrastructure and financial technology.
-- Developer experience and programming language design.
-- Product thinking and technology entrepreneurship.
-- Open-source software and collaborative engineering.
-
-I enjoy exchanging ideas with people who are curious, technically driven, and passionate about building meaningful things.
-
----
-
-### Let's connect
-
-I'm always open to meaningful conversations, interesting engineering challenges, collaborative opportunities, and opportunities to contribute to ambitious products.
-
-- **Portfolio:** [devapus.vercel.app](https://devapus.vercel.app)
-- **GitHub:** [Explore my repositories](https://github.com/devapus)
-- **X:** [@dev_apus](https://x.com/dev_apus)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/devapus)
-
----
-
-<p align="center">
-  <i>Curiosity drives exploration. Engineering turns ideas into reality.</i>
-</p>
+I use Cursor daily and review everything it writes.
